@@ -3,7 +3,7 @@
 Пакет NuGet доступен по [ссылке](https://www.nuget.org/packages/Carret).
 
 ## Основная информация о структуре
-### Класс _UpdateString_ содержит следующие методы:
+### Методы класса UpdateString
 * Конструктор класса **UpdateString(_params string[]_)**
 * **Write(_params string[]_)** - Метод вывода на экран
 * **RemoveIndex(_int_)** - Для удаления одного из элементов строки на вывод
